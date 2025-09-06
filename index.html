@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Three Simple Sky & Sea Checks (Fall 2025)</title>
+  <meta name="description" content="A neutral, one-page, do-it-yourself validation sheet: three future-dated observations using public data and your own eyes.">
+  <style>
+    :root{
+      --bg:#0b0f19; --fg:#e5e7eb; --muted:#9ca3af; --card:#111827; --accent:#f59e0b; --link:#93c5fd; --ok:#34d399; --warn:#f59e0b;
+    }
+    @media (prefers-color-scheme: light) {
+      :root{ --bg:#ffffff; --fg:#0b1220; --muted:#4b5563; --card:#f3f4f6; --accent:#b45309; --link:#1d4ed8; }
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,sans-serif;line-height:1.6}
+    main{max-width:880px;margin:0 auto;padding:24px}
+    header{margin:8px 0 24px 0}
+    h1{font-size:1.85rem;margin:0 0 6px 0}
+    h2{font-size:1.25rem;margin:24px 0 8px 0}
+    p.lead{color:var(--muted);margin:0 0 12px 0}
+    .card{background:var(--card);border:1px solid rgba(255,255,255,0.08);border-radius:12px;padding:16px;margin:16px 0}
+    .row{display:grid;grid-template-columns:1fr;gap:12px}
+    @media (min-width:780px){.row{grid-template-columns:1fr 1fr}}
+    a{color:var(--link);text-decoration:none}
+    a:hover{text-decoration:underline}
+    code{background:rgba(255,255,255,0.08);padding:2px 6px;border-radius:6px}
+    ul.check{list-style:none;padding-left:0;margin:8px 0}
+    ul.check li{margin:6px 0;padding-left:28px;position:relative}
+    ul.check li::before{content:"□";position:absolute;left:0;top:0;color:var(--muted)}
+    .badge{display:inline-block;border:1px solid rgba(255,255,255,0.18);border-radius:999px;padding:2px 10px;font-size:0.8rem;color:var(--muted)}
+    .btnbar{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 4px 0}
+    button{background:transparent;border:1px solid rgba(255,255,255,0.18);color:var(--fg);border-radius:10px;padding:8px 12px;cursor:pointer}
+    button:hover{border-color:var(--fg)}
+    .grid2{display:grid;gap:10px}
+    @media (min-width:680px){.grid2{grid-template-columns:1fr 1fr}}
+    footer{color:var(--muted);font-size:0.9rem;margin:24px 0 12px 0}
+    hr{border:none;border-top:1px solid rgba(255,255,255,0.15);margin:18px 0}
+    .pill{display:inline-flex;gap:8px;align-items:center}
+    .pill .dot{width:10px;height:10px;border-radius:999px;background:var(--accent)}
+    .small{font-size:0.92rem}
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,"Liberation Mono","DejaVu Sans Mono",monospace}
+    /* Print */
+    @media print{
+      .btnbar{display:none}
+      a{text-decoration:none}
+      main{padding:0}
+      .card{break-inside:avoid}
+    }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="pill"><span class="dot" aria-hidden="true"></span><span class="badge">Neutral validation sheet • No math required</span></div>
+    <h1>Three Simple Sky &amp; Sea Checks (Fall 2025)</h1>
+    <p class="lead">These are future-dated, falsifiable observations you can run yourself in New York City (or adjust for your location). Each test uses your senses + public data. No prior context required.</p>
+    <div class="btnbar">
+      <button type="button" onclick="window.print()">Print / Save as PDF</button>
+      <button type="button" onclick="scrollTo(0,0)">Back to top</button>
+    </div>
+  </header>
+
+  <section class="card">
+    <h2>How to Use This Page</h2>
+    <ol>
+      <li><strong>Pick a test.</strong> Each has dates, a clear prediction, and links to independent sources.</li>
+      <li><strong>Write down what you observe</strong> (use the mini log below).</li>
+      <li><strong>Decide for yourself:</strong> If a prediction fails, discard it. If it holds, you’ve independently verified a claim without needing anyone’s interpretation.</li>
+    </ol>
+    <p class="small">Timezone note: examples below assume <span class="mono">America/New_York</span>. If you’re elsewhere, use local times on the linked reference pages.</p>
+  </section>
+
+  <!-- Test 1 -->
+  <section class="card" id="t1">
+    <h2>Test 1 — Supermoon Size Comparison (Nov&nbsp;5 and Dec&nbsp;4, 2025)</h2>
+    <p><strong>Prediction:</strong> On <strong>Nov&nbsp;5, 2025</strong> (and again <strong>Dec&nbsp;4, 2025</strong>), the full Moon will appear larger than a typical full Moon. If you photograph the Moon with the same phone, zoom, and framing, its pixel diameter on these dates should be roughly <strong>~7–14% larger</strong> than a non-super full Moon captured this fall (e.g., early October 2025).</p>
+    <div class="grid2">
+      <div>
+        <h3>How to Run It</h3>
+        <ul class="check">
+          <li>Use the <em>same device + zoom level</em> each night. Handheld is OK; steadier is better.</li>
+          <li>Take one reference photo around a non-super full Moon (e.g., <strong>Oct 7, 2025</strong>).</li>
+          <li>Take comparison photos on <strong>Nov 5</strong> and (optional) <strong>Dec 4</strong>.</li>
+          <li>Open images in any editor and measure the Moon’s <em>pixel diameter</em>; compare percentages.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Independent Sources</h3>
+        <ul>
+          <li>Full Moon calendars &amp; supermoon listings: <a href="https://www.timeanddate.com/moon/phases/" target="_blank" rel="noopener">timeanddate.com</a></li>
+          <li>General background: <a href="https://science.nasa.gov/moon/observing-the-moon/what-is-a-supermoon/" target="_blank" rel="noopener">NASA: What is a supermoon?</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Test 2 -->
+  <section class="card" id="t2">
+    <h2>Test 2 — Tide Range Spike Near Perigean Full Moon (Nov&nbsp;5–7 vs mid-Nov&nbsp;2025)</h2>
+    <p><strong>Prediction:</strong> At the NYC NOAA station <strong>8518750 (The Battery)</strong>, the <em>daily tidal range</em> (High minus Low) on <strong>Nov&nbsp;5–7, 2025</strong> (spring tide near supermoon) will be <strong>meaningfully larger</strong> than the range during a neap-tide window around the quarter phase (e.g., ~<strong>Nov&nbsp;12–14</strong>). Expect at least a <strong>~15% bump</strong> in average range on the spring-tide days.</p>
+    <div class="grid2">
+      <div>
+        <h3>How to Run It</h3>
+        <ul class="check">
+          <li>Open NOAA tides for station <strong>8518750</strong> on the dates above.</li>
+          <li>Record each day’s <em>Predicted High</em> and <em>Predicted Low</em> heights (units don’t matter for differences).</li>
+          <li>Compute simple range: <code>range = High − Low</code> for each day.</li>
+          <li>Compare the average range of Nov&nbsp;5–7 vs Nov&nbsp;12–14.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Independent Sources</h3>
+        <ul>
+          <li>NOAA Tide Predictions: <a href="https://tidesandcurrents.noaa.gov/noaatidepredictions.html?id=8518750" target="_blank" rel="noopener">Station 8518750 — The Battery, NY</a></li>
+          <li>Background on spring vs neap tides: <a href="https://oceanservice.noaa.gov/facts/spring-neap-tide.html" target="_blank" rel="noopener">NOAA Ocean Service</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Test 3 -->
+  <section class="card" id="t3">
+    <h2>Test 3 — Moonrise/Sunset Lock & Daily Lag (Nov&nbsp;4–7, 2025)</h2>
+    <p><strong>Prediction:</strong> In NYC on the <strong>Full Moon day (Nov&nbsp;5, 2025)</strong>, <em>moonrise will occur within ~10 minutes of local sunset</em>. On the following evenings (<strong>Nov&nbsp;6–7</strong>), the moonrise time will be roughly <strong>45–55 minutes later each day</strong> (the usual lunar daily lag).</p>
+    <div class="grid2">
+      <div>
+        <h3>How to Run It</h3>
+        <ul class="check">
+          <li>Look up NYC <em>sunset</em> and <em>moonrise</em> times for Nov&nbsp;4–7, 2025.</li>
+          <li>Confirm near-coincidence on Nov&nbsp;5 (within ~10 minutes).</li>
+          <li>Note the ~50-minute moonrise delay on Nov&nbsp;6 and again on Nov&nbsp;7.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Independent Sources</h3>
+        <ul>
+          <li>Sun/Moon tables: <a href="https://www.timeanddate.com/moon/usa/new-york" target="_blank" rel="noopener">timeanddate.com — New York</a></li>
+          <li>Phase geometry background: <a href="https://svs.gsfc.nasa.gov/4955/" target="_blank" rel="noopener">NASA SVS — Moon phase & libration</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Mini Observation Log</h2>
+    <div class="row">
+      <div>
+        <h3>Dates & Notes</h3>
+        <ul class="check">
+          <li>Date: __________ • Test: __________ • Observation: __________________________</li>
+          <li>Date: __________ • Test: __________ • Observation: __________________________</li>
+          <li>Date: __________ • Test: __________ • Observation: __________________________</li>
+          <li>Date: __________ • Test: __________ • Observation: __________________________</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Verdict (your call)</h3>
+        <ul class="check">
+          <li>Prediction held / failed: __________________________</li>
+          <li>Confidence (0–100%): __________________________</li>
+          <li>Would you rerun or try a variant? __________________________</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>FAQ (Short)</h2>
+    <p><strong>Do I need special tools?</strong> No. A phone camera (Test 1) and a web browser are enough.</p>
+    <p><strong>What if weather blocks observations?</strong> Use the linked data tables. You can still validate the timing and tide ranges.</p>
+    <p><strong>Why these dates?</strong> They’re future events visible in publicly maintained tables, so outcomes aren’t influenced by anyone’s interpretation.</p>
+  </section>
+
+  <footer>
+    <hr>
+    <p>Prepared as a neutral, single-page test sheet. No affiliation or endorsement implied by linked sources. © <span id="y"></span></p>
+  </footer>
+</main>
+<script>
+  document.getElementById('y').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
